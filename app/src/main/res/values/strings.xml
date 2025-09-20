@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">KrishiSetu</string>
+
+    <!-- Common Strings -->
+    <string name="loading">Loading…</string>
+    <string name="error">Error</string>
+    <string name="retry">Retry</string>
+    <string name="success">Success</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="submit">Submit</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="search">Search</string>
+    <string name="continue_text">Continue</string>
+    <string name="skip">Skip</string>
+
+    <!-- Auth Screen -->
+    <string name="welcome">Welcome to KrishiSetu</string>
+    <string name="welcome_subtitle">Your farming assistant</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="enter_phone">Enter your phone number</string>
+    <string name="password">Password</string>
+    <string name="enter_password">Enter your password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="name">Name</string>
+    <string name="enter_name">Enter your name</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Dashboard</string>
+    <string name="market_prices">Market Prices</string>
+    <string name="chat_assistant">Chat Assistant</string>
+    <string name="tutorials">Tutorials</string>
+    <string name="pest_detection">Pest Detection</string>
+    <string name="profile">Profile</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_hint">Type your question here…</string>
+    <string name="send">Send</string>
+    <string name="speak">Speak</string>
+    <string name="type_message">Type a message</string>
+    <string name="chat_welcome">Hello! How can I help with your farming questions today?</string>
+
+    <!-- Market Prices Screen -->
+    <string name="select_crop">Select Crop</string>
+    <string name="select_market">Select Market</string>
+    <string name="current_price">Current Price</string>
+    <string name="price_trend">Price Trend</string>
+    <string name="price_unit">₹/kg</string>
+    <string name="last_updated">Last updated: %s</string>
+    <string name="no_data_available">No data available</string>
+
+    <!-- Tutorials Screen -->
+    <string name="categories">Categories</string>
+    <string name="all_tutorials">All Tutorials</string>
+    <string name="watch_video">Watch Video</string>
+    <string name="read_article">Read Article</string>
+    <string name="farming_techniques">Farming Techniques</string>
+    <string name="crop_care">Crop Care</string>
+    <string name="soil_management">Soil Management</string>
+    <string name="irrigation">Irrigation</string>
+
+    <!-- Pest Detection Screen -->
+    <string name="take_photo">Take Photo</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="detect_pest">Detect Pest</string>
+    <string name="pest_result">Detection Result</string>
+    <string name="prevention_methods">Prevention Methods</string>
+    <string name="treatment_options">Treatment Options</string>
+    <string name="camera_permission_required">Camera permission is required to take photos</string>
+    <string name="camera_permission_denied">Camera permission denied. You can enable it in app settings.</string>
+
+    <!-- Profile Screen -->
+    <string name="my_profile">My Profile</string>
+    <string name="personal_details">Personal Details</string>
+    <string name="language">Language</string>
+    <string name="notifications">Notifications</string>
+    <string name="help_support">Help &amp; Support</string>
+    <string name="about_app">About App</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirmation">Are you sure you want to logout?</string>
+    <string name="change_language">Change Language</string>
+    <string name="notification_settings">Notification Settings</string>
+
+    <!-- Languages -->
+    <string name="english">English</string>
+    <string name="hindi">हिंदी</string>
+    <string name="marathi">मराठी</string>
+    <string name="bengali">বাংলা</string>
+    <string name="tamil">தமிழ்</string>
+    <string name="telugu">తెలుగు</string>
+    <string name="gujarati">ગુજરાતી</string>
+    <string name="kannada">ಕನ್ನಡ</string>
+    <string name="malayalam">മലയാളം</string>
+    <string name="punjabi">ਪੰਜਾਬੀ</string>
+
+    <!-- Error Messages -->
+    <string name="error_network">Network error. Please check your connection.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+    <string name="error_invalid_phone">Please enter a valid phone number</string>
+    <string name="error_invalid_password">Password must be at least 6 characters</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_name">Please enter a valid name</string>
+    <string name="error_login_failed">Login failed. Please check your credentials.</string>
+    <string name="error_register_failed">Registration failed. Please try again.</string>
+
+    <!-- Success Messages -->
+    <string name="success_login">Login successful</string>
+    <string name="success_register">Registration successful</string>
+    <string name="success_profile_update">Profile updated successfully</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">KrishiSetu Alerts</string>
+    <string name="notification_channel_description">Price alerts and farming tips</string>
+    <string name="price_alert_title">Price Alert for %s</string>
+    <string name="price_alert_message">Price for %s has changed to ₹%s</string>
+    <string name="farming_tip_title">Farming Tip</string>
+
+    <!-- About App -->
+    <string name="about_app_title">About KrishiSetu</string>
+    <string name="about_app_description">KrishiSetu is a comprehensive farming assistant app that helps farmers with market prices, crop advice, pest detection, and educational resources.</string>
+    <string name="version">Version %s</string>
+    <string name="privacy_policy">Privacy Policy</string>
+    <string name="terms_conditions">Terms &amp; Conditions</string>
+
+    <!-- Help & Support -->
+    <string name="faq">FAQ</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="feedback">Feedback</string>
+    <string name="rate_app">Rate App</string>
+
+    <!-- Crop Names -->
+    <string name="wheat">Wheat</string>
+    <string name="rice">Rice</string>
+    <string name="corn">Corn</string>
+    <string name="sugarcane">Sugarcane</string>
+    <string name="cotton">Cotton</string>
+    <string name="soybean">Soybean</string>
+    <string name="potato">Potato</string>
+    <string name="tomato">Tomato</string>
+    <string name="onion">Onion</string>
+    <string name="chilli">Chilli</string>
+</resources>
